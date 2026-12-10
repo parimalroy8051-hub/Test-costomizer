@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parimal Roy | Aspiring Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="profile.png">
+  <meta name="description" content="Parimal Roy - Aspiring Developer and Tech Enthusiast. Explore my social profiles and connect with me.">
+
+<meta name="author" content="Parimal Roy">
+
+<meta property="og:title" content="Parimal Roy | Digital Profile">
+
+<meta property="og:description" content="Aspiring Developer | Tech Enthusiast">
+
+<meta property="og:type" content="website">
+  <meta property="og:image" content="profile.png">
+
+<meta property="og:image:width" content="1200">
+
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="Parimal Roy | Digital Profile">
+
+<meta name="twitter:description" content="Aspiring Developer | Tech Enthusiast">
+
+<meta name="twitter:image" content="profile.png">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(184, 255, 101, 0.10), transparent 45%),
+        #0b0b0f;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 35px 18px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(184, 255, 101, 0.45);
+    border-radius: 25px;
+    padding: 35px 22px;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+    0 0 15px rgba(75, 95, 255, 0.15),
+    0 0 35px rgba(110, 75, 220, 0.10),
+    0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+.profile {
+    display: block;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #b8ff65;
+    object-fit: cover;
+    margin: 0 auto 18px auto;
+
+    box-shadow:
+        0 0 12px rgba(184, 255, 101, 0.5),
+        0 0 30px rgba(184, 255, 101, 0.25),
+        0 0 50px rgba(184, 255, 101, 0.12);
+
+    transition: all 0.4s ease;
+}
+
+.profile:hover {
+    transform: scale(1.06);
+
+    box-shadow:
+        0 0 18px rgba(184, 255, 101, 0.7),
+        0 0 40px rgba(184, 255, 101, 0.4);
+}
+
+.bio {
+    color: #c4c4cc;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #b8ff65;
+    font-size: 12px;
+    margin-bottom: 28px;
+    letter-spacing: 0.3px;
+}
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #b8ff65;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #b8ff65;
+}
+
+.badge {
+    display: inline-block;
+    color: #b8ff65;
+    background: rgba(184, 255, 101, 0.08);
+    border: 1px solid rgba(184, 255, 101, 0.5);
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+    box-shadow: 0 0 15px rgba(184, 255, 101, 0.12);
+}
+  .about {
+    margin: 0 0 30px;
+    padding: 20px 18px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(184, 255, 101, 0.2);
+    border-radius: 16px;
+    text-align: left;
+}
+
+.about-heading {
+    color: #b8ff65;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    color: #c4c4cc;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0.2px;
+}
+  .skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.skill {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--skill-color);
+    color: var(--skill-color);
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.skill:nth-child(1) {
+    --skill-color: #ff8c42;
+}
+
+.skill:nth-child(2) {
+    --skill-color: #42a5f5;
+}
+
+.skill:nth-child(3) {
+    --skill-color: #f7df1e;
+}
+
+.skill:hover {
+    background: var(--skill-color);
+    color: #111;
+    transform: translateY(-3px);
+}
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.link {
+    text-decoration: none;
+    color: #f1f1f5;
+    background: linear-gradient(135deg, #354bbd, #6840b0);
+    border: 1px solid rgba(125, 130, 255, 0.35);
+    padding: 15px;
+    border-radius: 13px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+
+.link:hover {
+    background: linear-gradient(135deg, #456cff, #8955e8);
+    color: #ffffff;
+    border-color: #a99aff;
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 0 25px rgba(100, 90, 255, 0.45);
+}
+
+.contact {
+    background: linear-gradient(135deg, #a9ed55, #91df3e);
+    color: #111;
+    border: none;
+    box-shadow: 0 3px 12px rgba(184, 255, 101, 0.12);
+    font-weight: 800;
+}
+
+.contact:hover {
+    background: linear-gradient(135deg, #caff85, #a5ff5c);
+    color: #111;
+    box-shadow: 0 0 25px rgba(184, 255, 101, 0.4);
+}
+
+.socials {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+.socials a {
+    color: #b8ff65;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 13px;
+    border: 1px solid #30303a;
+    border-radius: 10px;
+    background: #191920;
+    transition: 0.3s ease;
+}
+
+.socials a:hover {
+    background: #b8ff65;
+    color: #111;
+    border-color: #b8ff65;
+    transform: translateY(-3px);
+}
+
+footer {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(105, 115, 255, 0.25);
+    color: #888895;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    line-height: 1.8;
+    text-align: center;
+}
+  
+  @media (max-width: 480px) {
+    body {
+        padding: 30px 16px;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+
+    .profile {
+        width: 115px;
+        height: 115px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .link {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .socials {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+  }
+
+.link:active {
+    transform: scale(0.96);
+    filter: brightness(1.2);
+    box-shadow: 0 0 25px rgba(100, 90, 255, 0.5);
+    transition: 0.15s ease;
+}
+
+.container {
+    animation: fadeUp 0.9s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.links .link {
+    opacity: 0;
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.links .link:nth-child(1) {
+    animation-delay: 0.3s;
+}
+
+.links .link:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.links .link:nth-child(3) {
+    animation-delay: 0.7s;
+}
+
+.links .link:nth-child(4) {
+    animation-delay: 0.9s;
+}
+.profile {
+    animation: floatPhoto 3s ease-in-out infinite;
+}
+
+@keyframes floatPhoto {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+  
+</style>
+</head>
+
+<body>
+
+<!-- ========== CUSTOMER DETAILS: EDIT BELOW ========== -->
+
+<div class="container">
+<!-- CUSTOMER PROFILE PHOTO -->
+    <img class="profile" src="profile.png" alt="Profile Photo">
+
+    <div class="badge">✦ Parimal roy</div>
+<!-- CUSTOMER BIO -->
+    <p class="bio">A Meddle Class Boy With Huge Dream</p>
+<!-- CUSTOMER STATUS -->  
+  <div class="status"><span class="status-dot"></span>I want to more learn</div>
+<!-- CUSTOMER SKILLS -->  
+<div class="skills">
+    <div class="skill">Coder</div>
+    <div class="skill">Developer</div>
+    <div class="skill">Hacker</div>
+</div>
+<!-- CUSTOMER ABOUT -->
+  <div class="about">
+    <div class="about-heading">ABOUT ME</div>
+    <p>I am parimal roy and I am from west Bengal india.</p>
+  </div>
+ <!-- CUSTOMER SOCIAL LINKS --> 
+    <div class="links">
+
+        <a href="https://ipsosisay.com/" class="link">
+<i class="fa-brands fa-instagram"></i> Instagram
+</a>
+
+        <a href="https://ipsosisay.com/" class="link">
+<i class="fa-brands fa-youtube"></i> YouTube Channel
+</a>
+
+        <a href="https://ipsosisay.com/" target="_blank" class="link">
+<i class="fa-brands fa-telegram"></i> Telegram Channel
+</a>
+
+        <a href="https://ipsosisay.com/" target="_blank" class="link contact">
+    <i class="fa-brands fa-whatsapp"></i>
+    Contact on WhatsApp
+</a>
+    </div>
+<!-- CUSTOMER EXTRA SOCIAL LINKS -->
+    <div class="socials">
+        <a href="https://ipsosisay.com/">Facebook</a>
+        <a href="https://ipsosisay.com/">LinkedIn</a>
+        <a href="https://ipsosisay.com/">Twitter</a>
+    </div>
+<!-- CUSTOMER FOOTER -->
+    <footer>Thanks for visited</footer>
+
+</div>
+
+
+
+</body></html>
